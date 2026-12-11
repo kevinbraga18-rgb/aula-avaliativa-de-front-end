@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vídeo animado e roteiro educativo sobre inteligência artificial.">
+    <title>IA em Foco | Vídeo sobre IA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">O que é IA?</a>
+            <a href="funcoes.html">Funções</a>
+            <a href="passo-a-passo.html">Passo a passo</a>
+            <a href="exemplos.html">Exemplos</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="pagamento.html">Pagamento</a>
+            <a class="active" aria-current="page" href="video-ia.html">Vídeo IA</a>
+        </nav>
+        <form class="site-search" role="search">
+            <label class="sr-only" for="site-search-input">Buscar no site</label>
+            <input id="site-search-input" type="search" placeholder="Buscar um assunto..." autocomplete="off" aria-controls="site-search-results" aria-expanded="false">
+            <button type="submit" aria-label="Buscar"><span aria-hidden="true">⌕</span></button>
+            <div class="site-search-results" id="site-search-results" role="region" aria-live="polite" hidden></div>
+        </form>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <span class="eyebrow">VÍDEO EXPLICATIVO · 4 CENAS</span>
+            <h1>Inteligência artificial em <span>menos de um minuto.</span></h1>
+            <p>Assista à animação legendada de cerca de 40 segundos, avance pelas cenas ou exporte o vídeo. O roteiro completo também está disponível.</p>
+        </section>
+
+        <section class="explainer-player" aria-label="Vídeo explicativo sobre inteligência artificial">
+            <div class="explainer-stage" data-explainer-stage aria-live="polite">
+                <div class="explainer-visual" data-explainer-visual data-scene="0" aria-hidden="true">
+                    <span class="explainer-orbit"></span>
+                    <span class="explainer-visual-core">IA</span>
+                    <span class="explainer-visual-dot dot-a"></span>
+                    <span class="explainer-visual-dot dot-b"></span>
+                    <span class="explainer-visual-dot dot-c"></span>
+                    <span class="explainer-visual-dot dot-d"></span>
+                </div>
+                <div class="explainer-caption">
+                    <span class="explainer-scene-label" data-explainer-label>CENA 1 DE 4</span>
+                    <h2 data-explainer-title>O que é inteligência artificial?</h2>
+                    <p data-explainer-caption>IA é uma tecnologia que ajuda computadores a reconhecer padrões e realizar tarefas, como compreender textos ou identificar imagens.</p>
+                </div>
+            </div>
+
+            <div class="explainer-controls">
+                <button class="explainer-control" type="button" data-explainer-previous aria-label="Cena anterior">‹</button>
+                <button class="explainer-play" type="button" data-explainer-play aria-pressed="false">▶ Reproduzir</button>
+                <button class="explainer-control" type="button" data-explainer-next aria-label="Próxima cena">›</button>
+                <div class="explainer-progress" role="group" aria-label="Selecionar cena">
+                    <button class="explainer-progress-step is-active" type="button" data-explainer-step="0" aria-label="Ir para cena 1" aria-pressed="true"></button>
+                    <button class="explainer-progress-step" type="button" data-explainer-step="1" aria-label="Ir para cena 2" aria-pressed="false"></button>
+                    <button class="explainer-progress-step" type="button" data-explainer-step="2" aria-label="Ir para cena 3" aria-pressed="false"></button>
+                    <button class="explainer-progress-step" type="button" data-explainer-step="3" aria-label="Ir para cena 4" aria-pressed="false"></button>
+                </div>
+            </div>
+            <div class="explainer-export">
+                <p data-export-status role="status">O vídeo tem legendas. O formato MP4 depende do suporte do navegador.</p>
+                <button class="explainer-download" type="button" data-export-video>Exportar vídeo</button>
+                <a class="explainer-download" data-download-video hidden>Baixar vídeo gerado</a>
+            </div>
+            <canvas class="explainer-export-canvas" data-export-canvas width="1280" height="720" aria-hidden="true"></canvas>
+        </section>
+
+        <details class="explainer-script">
+            <summary>Ler o roteiro e a narração</summary>
+            <ol>
+                <li><strong>O que é IA?</strong> Inteligência artificial é uma tecnologia que ajuda computadores a reconhecer padrões e realizar tarefas como compreender textos ou identificar imagens.</li>
+                <li><strong>Como aprende?</strong> Muitos sistemas analisam exemplos e dados para encontrar padrões. Eles não pensam como pessoas e podem errar.</li>
+                <li><strong>Onde aparece?</strong> Recomendações, assistentes virtuais, tradução e criação de conteúdo são alguns exemplos do cotidiano.</li>
+                <li><strong>Use com responsabilidade.</strong> Faça perguntas claras, confira informações importantes e não compartilhe dados pessoais.</li>
+            </ol>
+            <a class="script-download" href="roteiro-video-ia.txt" download>Baixar roteiro em texto <span aria-hidden="true">↓</span></a>
+        </details>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <p>Conteúdo educativo e ilustrativo sobre inteligência artificial.</p>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>

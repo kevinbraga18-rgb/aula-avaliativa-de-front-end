@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demonstração visual das opções Pix, crédito e débito, sem processar pagamentos.">
+    <title>IA em Foco | Pagamento demonstrativo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">O que é IA?</a>
+            <a href="funcoes.html">Funções</a>
+            <a href="passo-a-passo.html">Passo a passo</a>
+            <a href="exemplos.html">Exemplos</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a class="active" aria-current="page" href="pagamento.html">Pagamento</a>
+            <a href="video-ia.html">Vídeo IA</a>
+        </nav>
+        <form class="site-search" role="search">
+            <label class="sr-only" for="site-search-input">Buscar no site</label>
+            <input id="site-search-input" type="search" placeholder="Buscar um assunto..." autocomplete="off" aria-controls="site-search-results" aria-expanded="false">
+            <button type="submit" aria-label="Buscar"><span aria-hidden="true">⌕</span></button>
+            <div class="site-search-results" id="site-search-results" role="region" aria-live="polite" hidden></div>
+        </form>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <span class="eyebrow">PAGAMENTO DEMONSTRATIVO</span>
+            <h1>Escolha uma forma de <span>pagamento.</span></h1>
+            <p>Veja como Pix, crédito e débito podem aparecer em uma página de pagamento. Esta demonstração não realiza cobranças.</p>
+        </section>
+
+        <section class="payment-demo" aria-labelledby="payment-title">
+            <div class="payment-demo-heading">
+                <div>
+                    <span class="eyebrow">PLANO DE EXEMPLO</span>
+                    <h2 id="payment-title">Assistente de IA</h2>
+                </div>
+                <div class="payment-demo-price"><span>VALOR ILUSTRATIVO</span><strong>R$ 29,90</strong><small>por mês</small></div>
+            </div>
+
+            <div class="payment-methods" role="group" aria-label="Escolha uma forma de pagamento">
+                <button class="payment-method is-active" type="button" data-payment-method="pix" aria-pressed="true"><span class="pix-mark">✣</span> Pix</button>
+                <button class="payment-method" type="button" data-payment-method="credit" aria-pressed="false"><span class="card-mark">▰</span> Crédito</button>
+                <button class="payment-method" type="button" data-payment-method="debit" aria-pressed="false"><span class="card-mark">▰</span> Débito</button>
+            </div>
+
+            <div class="payment-panel" data-payment-panel="pix">
+                <div class="payment-panel-copy">
+                    <span class="mini-label">PIX · DEMONSTRAÇÃO</span>
+                    <h3>QR Code ilustrativo</h3>
+                    <p>Este código é apenas uma imagem de exemplo. Ele não identifica uma chave Pix e não pode ser usado para pagar.</p>
+                    <span class="demo-only-label">SEM COBRANÇA · SEM DADOS BANCÁRIOS</span>
+                </div>
+                <figure class="qr-demo">
+                    <svg viewBox="0 0 29 29" role="img" aria-label="Ilustração de QR Code demonstrativo, não válido para pagamento">
+                        <rect width="29" height="29" rx="2" fill="#fff"/>
+                        <path d="M1 1h8v8H1zM20 1h8v8h-8zM1 20h8v8H1z" fill="#21163f"/>
+                        <path d="M3 3h4v4H3zM22 3h4v4h-4zM3 22h4v4H3z" fill="#fff"/>
+                        <path d="M4 4h2v2H4zM23 4h2v2h-2zM4 23h2v2H4z" fill="#21163f"/>
+                        <path d="M11 1h2v2h-2zM14 1h2v2h-2zM11 4h3v2h-3zM16 5h2v2h-2zM10 8h2v2h-2zM13 8h2v2h-2zM17 9h2v2h-2zM20 11h2v2h-2zM23 11h2v2h-2zM26 10h2v2h-2zM1 11h2v2H1zM5 11h3v2H5zM9 12h2v2H9zM13 12h2v2h-2zM17 13h2v2h-2zM22 14h2v2h-2zM26 14h2v2h-2zM1 15h2v2H1zM5 15h2v2H5zM9 16h2v2H9zM12 16h2v2h-2zM18 16h2v2h-2zM23 17h2v2h-2zM11 20h2v2h-2zM15 20h2v2h-2zM18 21h2v2h-2zM22 21h2v2h-2zM26 20h2v2h-2zM10 24h2v2h-2zM14 24h2v2h-2zM18 25h2v2h-2zM22 25h2v2h-2zM26 24h2v2h-2z" fill="#21163f"/>
+                        <rect x="10" y="12" width="9" height="5" rx="1" fill="#f3efff"/>
+                        <text x="14.5" y="15.6" fill="#7048e8" font-family="Arial, sans-serif" font-size="2.7" font-weight="700" text-anchor="middle">DEMO</text>
+                    </svg>
+                    <figcaption>QR Code de exemplo · não pagável</figcaption>
+                </figure>
+            </div>
+
+            <div class="payment-panel card-payment-panel" data-payment-panel="credit" hidden>
+                <div class="payment-panel-copy">
+                    <span class="mini-label">CARTÃO DE CRÉDITO</span>
+                    <h3>Crédito · demonstração</h3>
+                    <p>Um cartão ilustrativo mostra como essa opção poderia aparecer. Nenhum dado de cartão é solicitado ou processado.</p>
+                </div>
+                <div class="bank-card credit-card-art" role="img" aria-label="Ilustração de cartão de crédito demonstrativo">
+                    <span class="bank-card-chip"></span><span class="bank-card-label">CRÉDITO</span><strong>DEMO · DEMO · DEMO</strong><small>EXEMPLO</small>
+                </div>
+            </div>
+
+            <div class="payment-panel card-payment-panel" data-payment-panel="debit" hidden>
+                <div class="payment-panel-copy">
+                    <span class="mini-label">CARTÃO DE DÉBITO</span>
+                    <h3>Débito · demonstração</h3>
+                    <p>Esta ilustração é apenas visual. Para aceitar pagamentos reais, é preciso integrar um provedor seguro.</p>
+                </div>
+                <div class="bank-card debit-card-art" role="img" aria-label="Ilustração de cartão de débito demonstrativo">
+                    <span class="bank-card-chip"></span><span class="bank-card-label">DÉBITO</span><strong>DEMO · DEMO · DEMO</strong><small>EXEMPLO</small>
+                </div>
+            </div>
+
+            <p class="payment-disclaimer">Página de demonstração: não insira informações financeiras. Nenhuma transação será realizada.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <p>Conteúdo educativo e ilustrativo sobre inteligência artificial.</p>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>

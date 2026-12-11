@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário demonstrativo de cadastro do IA em Foco.">
+    <title>IA em Foco | Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">O que é IA?</a>
+            <a href="funcoes.html">Funções</a>
+            <a href="passo-a-passo.html">Passo a passo</a>
+            <a href="exemplos.html">Exemplos</a>
+            <a class="active" aria-current="page" href="cadastro.html">Cadastro</a>
+            <a href="pagamento.html">Pagamento</a>
+            <a href="video-ia.html">Vídeo IA</a>
+        </nav>
+        <form class="site-search" role="search">
+            <label class="sr-only" for="site-search-input">Buscar no site</label>
+            <input id="site-search-input" type="search" placeholder="Buscar um assunto..." autocomplete="off" aria-controls="site-search-results" aria-expanded="false">
+            <button type="submit" aria-label="Buscar"><span aria-hidden="true">⌕</span></button>
+            <div class="site-search-results" id="site-search-results" role="region" aria-live="polite" hidden></div>
+        </form>
+    </header>
+
+    <main class="signup-main">
+        <section class="signup-layout">
+            <div class="signup-art">
+                <span class="signup-orbit signup-orbit-one"></span>
+                <span class="signup-orbit signup-orbit-two"></span>
+                <span class="signup-spark signup-spark-one">✦</span>
+                <span class="signup-spark signup-spark-two">✧</span>
+                <div class="signup-art-copy">
+                    <span class="eyebrow">FAÇA PARTE DA DESCOBERTA</span>
+                    <h1>Aprender sobre IA começa com <span>curiosidade.</span></h1>
+                    <p>Preencha o formulário para experimentar o cadastro demonstrativo do IA em Foco.</p>
+                    <span class="signup-art-badge">SIMPLES · RÁPIDO · ILUSTRATIVO</span>
+                </div>
+                <div class="signup-orb" aria-hidden="true">IA</div>
+            </div>
+
+            <div class="signup-panel">
+                <div class="signup-heading">
+                    <span class="eyebrow">NOVO POR AQUI?</span>
+                    <h2>Criar cadastro</h2>
+                    <p>Informe seus dados para continuar.</p>
+                </div>
+
+                <form class="signup-form" id="signup-form">
+                    <div class="form-field">
+                        <label for="signup-name">Nome completo</label>
+                        <input id="signup-name" name="name" type="text" placeholder="Ex.: Ana Silva" autocomplete="name" minlength="2" maxlength="80" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="signup-email">E-mail</label>
+                        <input id="signup-email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" maxlength="120" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="signup-password">Senha</label>
+                        <input id="signup-password" name="password" type="password" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" minlength="8" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="signup-confirm-password">Confirme sua senha</label>
+                        <input id="signup-confirm-password" name="confirm-password" type="password" placeholder="Digite a senha novamente" autocomplete="new-password" minlength="8" required>
+                    </div>
+                    <button class="signup-submit" type="submit">Cadastrar <span aria-hidden="true">→</span></button>
+                    <p class="form-disclaimer">Formulário demonstrativo: seus dados não são enviados nem armazenados.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="signup-success-dialog" id="signup-success-dialog" aria-labelledby="signup-success-title" aria-describedby="signup-success-message">
+        <div class="signup-dialog-content">
+            <span class="signup-success-icon" aria-hidden="true">✓</span>
+            <span class="eyebrow">CADASTRO CONCLUÍDO</span>
+            <h2 id="signup-success-title">Tudo certo!</h2>
+            <p id="signup-success-message">Cadastro concluído com sucesso! Este formulário é demonstrativo; seus dados não foram enviados nem armazenados.</p>
+            <button class="signup-dialog-button" type="button" data-close-signup-dialog>Continuar explorando</button>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-mark">IA</span> em foco</a>
+        <p>Conteúdo educativo e ilustrativo sobre inteligência artificial.</p>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
