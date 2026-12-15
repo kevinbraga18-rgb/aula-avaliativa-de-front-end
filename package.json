@@ -1,0 +1,12 @@
+{
+  "name": "aula-avaliativa-de-front-end",
+  "version": "1.0.0",
+  "description": "IA em Foco - Um guia ilustrado e simples para conhecer a inteligência artificial",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
