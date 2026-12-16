@@ -544,5 +544,8 @@ if (explainerPlayer) {
         window.requestAnimationFrame(recordFrame);
     });
 
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9983514520323792"
+     crossorigin="anonymous"></script>
+
     renderScene(activeScene);
 }
